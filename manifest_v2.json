@@ -117,6 +117,10 @@
       "en": {
         "name": "DICE CLOCK",
         "description": "DICE CLOCK — dice clock, shake to roll. Read the time from dice pips; shake it and it also works as dice, fun for parties.\n\n\n2026.11.9 update: added support for Smart Band 9, S5 41mm and REDMI Watch 6; shaking can now roll 1 / 3 / 5 dice; fixed the screen-on animation getting slow\n\n2026.11.8 was a fairly big optimization update: 1. Optimized the animation structure, 2. Changed the dice color to ivory white, 3. Changed the number of dice to 1, 3, 5 (based on community feedback); apparently 5 dice actually get used at drinking games, I don't drink so I wouldn't know hh 4. (Logic improvement) The result after shaking now stays fixed, and goes away after you tap the screen\n\nCurrently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro (10 / 11 incl. NFC). REDMI Watch seems to be able to load the band's bin, a strange logic, but people in the community have been found using it~\n\n2026.11.2 small update: added date and battery, and also made a Smart Band 9 Pro / 10 Pro version. To see it in action and detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      },
+      "ja": {
+        "name": "振るサイコロ DICE CLOCK",
+        "description": "DICE CLOCK — サイコロ時計、振ってサイコロを開く。サイコロの目で時刻を読み、振ればサイコロとしても使えます。パーティーでも遊べます。\n\n\n2026.11.9 アップデート：Smart Band 9、S5 41mm、REDMI Watch 6 に対応しました。振ったときのサイコロの数を 1 / 3 / 5 個から選べるようになり、画面点灯時のアニメーションが遅くなる問題を改善しました。\n\n2026.11.8 は比較的大きな最適化アップデートです。1. アニメーションの構造を最適化、2. サイコロの色をアイボリーホワイトに調整、3. 振るサイコロの数を 1、3、5 個に変更（コミュニティのフィードバックによる）。5個は実際に飲み会で使われるらしいのですが、私はお酒を飲まないのでよく分かりません hh 4.（ロジックの改善）振った後の結果が固定して残り、画面を軽くタップすると戻って消えます。\n\n現在 Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro（10 / 11 は NFC版含む）に対応しています。REDMI Watch でもバンドの bin を読み込めるようで、不思議な仕組みですが、コミュニティで使われているのが見つかっています～\n\n2026.11.2 小さなアップデート：日付と電池残量を追加し、Smart Band 9 Pro / 10 Pro 版も作りました。実際の動きや詳しい使い方は、小紅書（RedNote）の @叫我Brin就好 をご覧ください。"
       }
     },
     "enableAstroBoxCreatorFeatures": true
